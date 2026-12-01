@@ -47,12 +47,12 @@ Total: **3,622** lines of code across **6** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-01 | 0 | 2 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-01 | 1 | 2 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-03 | 1 | 2 | 0 | 0 | 0 | 13 |
-| 360d | 2025-12-05 | 2 | 2 | 0 | 2 | 0 | 75 |
-| last720d | 2024-12-10 | 2 | 5 | 0 | 2 | 0 | 85 |
+| 30d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-02 | 0 | 2 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-02 | 1 | 2 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-04 | 1 | 2 | 0 | 0 | 0 | 13 |
+| 360d | 2025-12-06 | 2 | 2 | 0 | 2 | 0 | 75 |
+| last720d | 2024-12-11 | 2 | 5 | 0 | 2 | 0 | 85 |
 
 ## Release assets
 
@@ -62,7 +62,7 @@ Total: **3,622** lines of code across **6** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **61** distros on [repology.org](https://repology.org/project/bcal). **16** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
+Reported by **60** distros on [repology.org](https://repology.org/project/bcal). **16** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -86,4 +86,4 @@ Install metadata for bcal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:37:28Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:29:51Z._
