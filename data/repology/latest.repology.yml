@@ -1,27 +1,14 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: yacp
   srcname: bcal
   binnames:
     - bcal
   visiblename: bcal
   version: "2.6"
-  origversion: 2.6-1
+  origversion: null
   status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: epel_8
-  srcname: bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-11.el8
-  status: outdated
   summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
   categories:
-    - Unspecified
+    - Math
 - repo: aur
   srcname: bcal
   binname: bcal
@@ -137,6 +124,30 @@
     - szlin@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.6"
+  origversion: 2.6-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: epel_8
+  srcname: bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: 2.4-11.el8
+  status: outdated
+  summary: Storage conversion and expression calculator
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
 - repo: epel_9
   srcname: bcal
   binnames:
@@ -167,22 +178,6 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: bcal
-  binnames:
-    - bcal
-    - bcal-debuginfo
-    - bcal-debugsource
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-4.fc39
-  status: outdated
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: bcal
@@ -200,20 +195,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-11.fc41
-  status: outdated
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: bcal
   binnames:
@@ -221,6 +202,20 @@
   visiblename: bcal
   version: "2.4"
   origversion: 2.4-9.fc41
+  status: outdated
+  summary: Storage conversion and expression calculator
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: 2.4-11.fc41
   status: outdated
   summary: Storage conversion and expression calculator
   licenses:
@@ -503,7 +498,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: bcal
   binnames:
     - bcal
@@ -516,7 +511,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: bcal
   binnames:
     - bcal
@@ -769,14 +764,3 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: yacp
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.6"
-  origversion: null
-  status: newest
-  summary: Storage conversion and expression calculator
-  categories:
-    - Math
