@@ -1,47 +1,102 @@
-- repo: nix_stable_24_05
+- repo: pkgsrc_2026_2
+  srcname: math/bcal
+  binname: bcal
+  visiblename: math/bcal
+  version: "2.5"
+  origversion: null
+  status: outdated
+  summary: Storage and general-purpose calculator
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
+- repo: pkgsrc_2026_3
+  srcname: math/bcal
+  binname: bcal
+  visiblename: math/bcal
+  version: "2.6"
+  origversion: null
+  status: newest
+  summary: Storage and general-purpose calculator
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
+- repo: pkgsrc_current
+  srcname: math/bcal
+  binname: bcal
+  visiblename: math/bcal
+  version: "2.6"
+  origversion: null
+  status: newest
+  summary: Storage and general-purpose calculator
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - math
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.2"
+  origversion: 2.2-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: 2.4-2
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: epel_8
   srcname: bcal
   visiblename: bcal
   version: "2.4"
-  origversion: null
+  origversion: 2.4-11.el8
   status: outdated
   summary: Storage conversion and expression calculator
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
-    - GPL-3.0-only
-- repo: nix_stable_24_11
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: bcal
+  binnames:
+    - bcal
   visiblename: bcal
   version: "2.4"
-  origversion: null
+  origversion: 2.4-2
   status: outdated
-  summary: Storage conversion and expression calculator
   maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_05
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
   srcname: bcal
+  binnames:
+    - bcal
   visiblename: bcal
   version: "2.4"
-  origversion: null
+  origversion: 2.4-2
   status: outdated
-  summary: Storage conversion and expression calculator
   maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: null
-  status: outdated
-  summary: Storage conversion and expression calculator
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-only
+    - szlin@debian.org
+  categories:
+    - misc
 - repo: aur
   srcname: bcal
   binname: bcal
@@ -170,17 +225,6 @@
     - szlin@debian.org
   categories:
     - misc
-- repo: epel_8
-  srcname: bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-11.el8
-  status: outdated
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
 - repo: epel_9
   srcname: bcal
   binnames:
@@ -228,20 +272,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-11.fc41
-  status: outdated
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: bcal
   binnames:
@@ -249,6 +279,20 @@
   visiblename: bcal
   version: "2.4"
   origversion: 2.4-9.fc41
+  status: outdated
+  summary: Storage conversion and expression calculator
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: 2.4-11.fc41
   status: outdated
   summary: Storage conversion and expression calculator
   licenses:
@@ -284,20 +328,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-12.fc43
-  status: legacy
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: bcal
   binnames:
@@ -306,6 +336,20 @@
   version: "2.5"
   origversion: 2.5-1.fc43
   status: outdated
+  summary: Storage conversion and expression calculator
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: 2.4-12.fc43
+  status: legacy
   summary: Storage conversion and expression calculator
   licenses:
     - GPL-3.0-or-later
@@ -326,20 +370,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: updates
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.6"
-  origversion: 2.6-1.fc45
-  status: newest
-  summary: Storage conversion and expression calculator
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: release
   srcname: bcal
   binnames:
@@ -348,6 +378,20 @@
   version: "2.5"
   origversion: 2.5-2.fc45
   status: legacy
+  summary: Storage conversion and expression calculator
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.6"
+  origversion: 2.6-1.fc45
+  status: newest
   summary: Storage conversion and expression calculator
   licenses:
     - GPL-3.0-or-later
@@ -367,6 +411,19 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
+- repo: raspbian_testing
+  subrepo: main
+  srcname: bcal
+  binnames:
+    - bcal
+  visiblename: bcal
+  version: "2.6"
+  origversion: 2.6-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
 - repo: freebsd
   srcname: math/bcal
   binname: bcal
@@ -399,12 +456,67 @@
     - szlin@debian.org
   categories:
     - misc
+- repo: nix_stable_24_05
+  srcname: bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: null
+  status: outdated
+  summary: Storage conversion and expression calculator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: null
+  status: outdated
+  summary: Storage conversion and expression calculator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_05
+  srcname: bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: null
+  status: outdated
+  summary: Storage conversion and expression calculator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: bcal
+  visiblename: bcal
+  version: "2.4"
+  origversion: null
+  status: outdated
+  summary: Storage conversion and expression calculator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_26_05
   srcname: bcal
   visiblename: bcal
   version: "2.5"
   origversion: null
   status: outdated
+  summary: Storage conversion and expression calculator
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: bcal
+  visiblename: bcal
+  version: "2.6"
+  origversion: null
+  status: newest
   summary: Storage conversion and expression calculator
   maintainers:
     - fallback-mnt-nix@repology
@@ -487,19 +599,6 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-2
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: bcal
   binnames:
@@ -512,57 +611,8 @@
     - szlin@debian.org
   categories:
     - misc
-- repo: pkgsrc_2026_2
-  srcname: math/bcal
-  binname: bcal
-  visiblename: math/bcal
-  version: "2.5"
-  origversion: null
-  status: outdated
-  summary: Storage and general-purpose calculator
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
-- repo: pkgsrc_2026_3
-  srcname: math/bcal
-  binname: bcal
-  visiblename: math/bcal
-  version: "2.6"
-  origversion: null
-  status: newest
-  summary: Storage and general-purpose calculator
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
-- repo: pkgsrc_current
-  srcname: math/bcal
-  binname: bcal
-  visiblename: math/bcal
-  version: "2.6"
-  origversion: null
-  status: newest
-  summary: Storage and general-purpose calculator
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - math
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.2"
-  origversion: 2.2-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: parrot
+  subrepo: parrot/main
   srcname: bcal
   binnames:
     - bcal
@@ -570,45 +620,6 @@
   version: "2.4"
   origversion: 2.4-2
   status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-2
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.4"
-  origversion: 2.4-2
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: bcal
-  binnames:
-    - bcal
-  visiblename: bcal
-  version: "2.6"
-  origversion: 2.6-1
-  status: newest
   maintainers:
     - szlin@debian.org
   categories:
