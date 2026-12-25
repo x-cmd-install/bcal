@@ -37,7 +37,7 @@ Total: **3,622** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 714 · **Forks**: 41 · **Open issues**: 19 · **Contributors**: 10
+- **Stars**: 715 · **Forks**: 41 · **Open issues**: 19 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,35 +47,18 @@ Total: **3,622** lines of code across **6** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 2 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-25 | 0 | 2 | 0 | 0 | 0 | 6 |
-| last180d | 2026-06-27 | 1 | 2 | 0 | 0 | 0 | 12 |
-| 360d | 2025-12-29 | 2 | 2 | 0 | 2 | 0 | 75 |
-| last720d | 2025-01-03 | 2 | 5 | 0 | 2 | 0 | 85 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 2 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-26 | 0 | 2 | 0 | 0 | 0 | 6 |
+| last180d | 2026-06-28 | 1 | 2 | 0 | 0 | 0 | 12 |
+| 360d | 2025-12-30 | 2 | 2 | 0 | 2 | 0 | 75 |
+| last720d | 2025-01-04 | 2 | 5 | 0 | 2 | 0 | 85 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [bcal-v2.6.tar.gz](https://github.com/jarun/bcal/releases/download/v2.6/bcal-v2.6.tar.gz) | 47.5 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **63** distros on [repology.org](https://repology.org/project/bcal). **19** are ✅ on the latest upstream release, **39** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.6` | ✅ latest |
-| Debian 14 | `2.6` | ✅ latest |
-| Debian 13 | `2.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4` | ⚠️ outdated |
-| Homebrew | `2.6` | ✅ latest |
-| Fedora rawhide | `2.6` | ✅ latest |
-| Nix unstable | `2.6` | ✅ latest |
-| Void | `2.6` | ✅ latest |
-| openSUSE Tumbleweed | `2.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -86,4 +69,4 @@ Install metadata for bcal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:40:37Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:30:07Z._
