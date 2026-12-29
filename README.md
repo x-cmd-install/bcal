@@ -37,22 +37,22 @@ Total: **3,622** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 715 · **Forks**: 41 · **Open issues**: 19 · **Contributors**: 10
+- **Stars**: 716 · **Forks**: 42 · **Open issues**: 19 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 19 · **Open issues**: 0 · **Commits**: 419
+- **Releases**: 16 · **Merged PRs**: 22 · **Open PRs**: 1 · **Closed issues**: 19 · **Open issues**: 0 · **Commits**: 419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 2 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-29 | 0 | 2 | 0 | 0 | 0 | 6 |
-| last180d | 2026-07-01 | 1 | 2 | 0 | 0 | 0 | 11 |
-| 360d | 2026-01-02 | 2 | 2 | 0 | 2 | 0 | 75 |
-| last720d | 2025-01-07 | 2 | 5 | 0 | 2 | 0 | 85 |
+| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 2 | 1 | 0 | 0 | 5 |
+| 90d | 2026-09-30 | 0 | 2 | 1 | 0 | 0 | 6 |
+| last180d | 2026-07-02 | 1 | 2 | 1 | 0 | 0 | 11 |
+| 360d | 2026-01-03 | 2 | 2 | 1 | 2 | 0 | 75 |
+| last720d | 2025-01-08 | 2 | 5 | 1 | 2 | 0 | 85 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for bcal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:44:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:44:42Z._
